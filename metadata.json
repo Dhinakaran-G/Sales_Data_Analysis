@@ -1,0 +1,5 @@
+
+{
+  "name": "AI-Powered Sales Dashboard",
+  "description": "An interactive sales dashboard that visualizes sales data using various chart types. It leverages the Gemini API to dynamically generate sales data for different years and allows users to filter data based on a sales threshold."
+}
